@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "DTC", ".", "{A045B2AB-8A99-40B8-ACEE-F41D95DF51CD}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.6.2"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_65167"
+		Debug.AspNetCompiler.PhysicalPath = "..\DTC\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_65167\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_65167"
+		Release.AspNetCompiler.PhysicalPath = "..\DTC\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_65167\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "65167"
+		SlnRelativePath = "..\DTC\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A045B2AB-8A99-40B8-ACEE-F41D95DF51CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A045B2AB-8A99-40B8-ACEE-F41D95DF51CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9D1AE8B-6D6F-422B-BD53-BBF2303DE9EC}
+	EndGlobalSection
+EndGlobal
